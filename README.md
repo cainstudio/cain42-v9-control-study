@@ -1,6 +1,6 @@
 # V9-CTRL-1: what explains CAIN-42 V9's gain?
 
-Status: AGI NOT ESTABLISHED · RSI EXPERIMENTAL · LEVEL E NOT ESTABLISHED · external replications 0.
+Status: AGI NOT ESTABLISHED · RSI EXPERIMENTAL · LEVEL E NOT ESTABLISHED · External verification of this repository: open.
 This is an internal control study by the same project, not an external replication.
 
 ## Result (20 fresh seed batches, 1,920 synthetic tasks per arm)
@@ -46,3 +46,6 @@ On the textbook suite the selected-minus-random difference is +2.41 points (Holm
     sha256sum -c FROZEN.sha256
     python3 -I -B analyze.py                          # recompute from raw data
     python3 -B run_controls.py 100 120 rerun.jsonl    # rerun (about 15 minutes)
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
